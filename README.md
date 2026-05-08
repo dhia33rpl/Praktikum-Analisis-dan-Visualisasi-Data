@@ -1,3 +1,6 @@
+Raihanah Nafidhia Sonyata - 30
+Nella Salsabilla -28
+
 <img width="1920" height="1080" alt="Screenshot 2026-05-08 075830" src="https://github.com/user-attachments/assets/db1989de-a6a5-4710-9b82-536c4ca64aef" />
 <img width="1920" height="1080" alt="Screenshot 2026-05-08 075841" src="https://github.com/user-attachments/assets/6c74eb22-9264-44d3-83b7-7146f933f42d" />
 <img width="1920" height="1080" alt="Screenshot 2026-05-08 075853" src="https://github.com/user-attachments/assets/b022c235-bcfe-4e40-a28f-0fa4f6a4d228" />
