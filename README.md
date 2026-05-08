@@ -1,3 +1,9 @@
+<img width="1920" height="1080" alt="Screenshot 2026-05-08 075830" src="https://github.com/user-attachments/assets/db1989de-a6a5-4710-9b82-536c4ca64aef" />
+<img width="1920" height="1080" alt="Screenshot 2026-05-08 075841" src="https://github.com/user-attachments/assets/6c74eb22-9264-44d3-83b7-7146f933f42d" />
+<img width="1920" height="1080" alt="Screenshot 2026-05-08 075853" src="https://github.com/user-attachments/assets/b022c235-bcfe-4e40-a28f-0fa4f6a4d228" />
+<img width="1920" height="1080" alt="Screenshot 2026-05-08 075902" src="https://github.com/user-attachments/assets/022e0774-fc4f-4f9e-b4fd-f1528080cfda" />
+<img width="1920" height="1080" alt="Screenshot 2026-05-08 075911" src="https://github.com/user-attachments/assets/2d34043b-16d1-494c-a14c-8351f5cf5ac8" />
+
 Laporan Praktikum Analisis Data Penjualan
 
 1. Business Question
@@ -18,12 +24,8 @@ Tahapan pembersihan dan persiapan data yang dilakukan:
 df.columns = df.columns.str.strip()
 
 
-GRAFIK FOTO
-<img width="1920" height="1080" alt="Screenshot 2026-05-08 075830" src="https://github.com/user-attachments/assets/db1989de-a6a5-4710-9b82-536c4ca64aef" />
-<img width="1920" height="1080" alt="Screenshot 2026-05-08 075841" src="https://github.com/user-attachments/assets/6c74eb22-9264-44d3-83b7-7146f933f42d" />
-<img width="1920" height="1080" alt="Screenshot 2026-05-08 075853" src="https://github.com/user-attachments/assets/b022c235-bcfe-4e40-a28f-0fa4f6a4d228" />
-<img width="1920" height="1080" alt="Screenshot 2026-05-08 075902" src="https://github.com/user-attachments/assets/022e0774-fc4f-4f9e-b4fd-f1528080cfda" />
-<img width="1920" height="1080" alt="Screenshot 2026-05-08 075911" src="https://github.com/user-attachments/assets/2d34043b-16d1-494c-a14c-8351f5cf5ac8" />
+
+
 
 
 
